@@ -1,62 +1,58 @@
-# Online Shopping Cart System using Java
+# 🛒 Online Shopping Cart System using Java
 
-## Project Overview
-The Online Shopping Cart System is a Java-based application developed using Object-Oriented Programming principles. The project simulates a real-world e-commerce cart where users can add products, apply discounts, and generate the final bill automatically.
-
-----
-
-## Features
-- Add products to cart
-- Product category management
-- Discount calculation
-- Billing system
-- Final price generation
-- Shopping cart display
+## 📌 Project Overview
+This project is a Java-based Online Shopping Cart System developed using Object-Oriented Programming (OOP) concepts. It simulates a real-world e-commerce system where users can add products, apply discounts, and generate a final bill.
 
 ---
 
-## OOP Concepts Used
-- Abstract Classes
-- Interfaces
-- Inheritance
-- Polymorphism
-- Encapsulation
-- Collections (ArrayList)
+## ✨ Features
+- 🛍️ Add products to cart  
+- 📂 Category-based products  
+- 💸 Automatic discount calculation  
+- 🧾 Final billing system  
+- 🧺 Cart management using ArrayList  
 
 ---
 
-## Technologies Used
-- Java
-- VS Code
-- GitHub
+## 🧠 OOP Concepts Used
+- 🧱 Abstract Class (Product)  
+- 🔌 Interface (Discountable)  
+- 🔄 Inheritance (Electronics, Clothing)  
+- 🎭 Polymorphism (Product reference)  
+- 🔒 Encapsulation (data hiding)  
+- 📚 Collections (ArrayList)  
 
 ---
 
-## Project Structure
-OnlineShoppingCartSystem/
-│
-├── Main.java
-└── README.md
+## 💻 Technologies Used
+- ☕ Java  
+- 🧑‍💻 VS Code / Notepad++  
+- 🌐 GitHub  
 
 ---
 
-## Output
-The application displays:
-- Product details
-- Discounts applied
-- Final prices
-- Total bill amount
+## 📤 Output
+The program displays:
+- 📦 Product details  
+- 💰 Discount applied  
+- 🧾 Final price  
+- 💳 Total bill amount  
 
 ---
 
-## Future Enhancements
-- GUI using Java Swing
-- Database integration
-- Login authentication
-- Payment gateway simulation
-- Order history storage
+## 🚀 Future Enhancements
+- 🖥️ GUI using Java Swing  
+- 🔐 Login system  
+- 💳 Payment simulation  
+- 🗄️ Database integration  
+- 📜 Order history tracking  
 
 ---
 
-## Conclusion
-This project demonstrates the implementation of Java OOP concepts through a real-time shopping cart application. It improves modular programming, code reusability, and software design understanding.
+## 🎯 Conclusion
+This project demonstrates real-world application of Java OOP concepts in an e-commerce system, improving modularity, reusability, and structured programming skills.
+
+---
+
+## ⭐ Author
+- 👩‍💻 Developed as a Java OOPS Mini Project
