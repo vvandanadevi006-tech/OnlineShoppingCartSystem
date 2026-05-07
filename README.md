@@ -53,6 +53,3 @@ The program displays:
 This project demonstrates real-world application of Java OOP concepts in an e-commerce system, improving modularity, reusability, and structured programming skills.
 
 ---
-
-## ⭐ Author
-- 👩‍💻 Developed as a Java OOPS Mini Project
